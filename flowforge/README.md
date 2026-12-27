@@ -13,5 +13,7 @@ order, and a status per task. A failed task blocks its descendants. Independent
 tasks keep their own outcomes. Unknown dependencies and cycles are rejected.
 Preview uses the sealed spec and does not execute tasks or read external state.
 
-The fixture suite covers dependency shapes, cycles, and failure propagation.
+`fixtures/cases.jsonl` holds 337 synthetic cases. They are many variations on a few
+scenarios, such as a dependency cycle or a failed task, and contain no real data. One
+test loops over all of them, so the runner counts them as a single test.
 Only the Python standard library is required.

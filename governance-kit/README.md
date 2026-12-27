@@ -12,3 +12,7 @@ python3 -m unittest discover -s tests -v
 ```
 
 The commands operate on input files. They make no IAM or storage changes.
+
+`fixtures/cases.jsonl` holds 585 synthetic cases. They are many variations on a few
+scenarios, such as an unowned access finding, and contain no real data. One
+test loops over all of them, so the runner counts them as a single test.

@@ -17,5 +17,9 @@ fails, a rerun checks the output and resumes. Other tenants continue. Files
 removed from the source are removed from the inventory. Existing output files
 are retained.
 
+`fixtures/cases.jsonl` holds 97 synthetic cases. They are many variations on a few
+scenarios, such as an unavailable tenant or a changed file, and contain no real data. One
+test loops over all of them, so the runner counts them as a single test.
+
 Use this local, POSIX prototype with trusted directory owners. Run it against
 test data. It does not connect to cloud storage or delete files.
